@@ -1,0 +1,11 @@
+entity.horror:skull_reaper.name=Skull Reaper
+entity.horror:cursed_crawler.name=Cursed Crawler
+entity.horror:shadow_stalker.name=Shadow Stalker
+entity.horror:bog_beast.name=Bog Beast
+entity.horror:wraith_spirit.name=Wraith Spirit
+
+biome.horror:skull_island.name=Skull Island
+biome.horror:swamp_terror.name=Swamp Terror
+biome.horror:corrupted_forest.name=Corrupted Forest
+
+chat.type.text=<%s> %s

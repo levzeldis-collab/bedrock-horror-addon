@@ -1,0 +1,53 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:biome": {
+    "description": {
+      "identifier": "horror:corrupted_forest"
+    },
+    "climate": {
+      "temperature": 0.3,
+      "downfall": 0.6,
+      "snow_accumulation": []
+    },
+    "surface_material_adjustments": [
+      {
+        "height": {
+          "top_material": "minecraft:dirt",
+          "top_material_count": 1,
+          "middle_materials": [
+            {
+              "material": "minecraft:dirt"
+            }
+          ],
+          "middle_material_count": 3,
+          "bottom_material": "minecraft:stone"
+        }
+      }
+    ],
+    "wildlife": {
+      "hostile": [
+        {
+          "identifier": "horror:shadow_stalker",
+          "weight": 85,
+          "min_count": 2,
+          "max_count": 5
+        },
+        {
+          "identifier": "horror:wraith_spirit",
+          "weight": 60,
+          "min_count": 1,
+          "max_count": 2
+        }
+      ],
+      "passive": [],
+      "ambient": [
+        {
+          "identifier": "minecraft:bat",
+          "weight": 100,
+          "min_count": 10,
+          "max_count": 20
+        }
+      ]
+    }
+  }
+}

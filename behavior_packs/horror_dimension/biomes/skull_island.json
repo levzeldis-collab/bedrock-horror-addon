@@ -1,0 +1,75 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:biome": {
+    "description": {
+      "identifier": "horror:skull_island"
+    },
+    "climate": {
+      "temperature": 0.8,
+      "downfall": 0.5,
+      "snow_accumulation": []
+    },
+    "surface_material_adjustments": [
+      {
+        "height": {
+          "top_material": "minecraft:bone_block",
+          "top_material_count": 1,
+          "middle_materials": [
+            {
+              "material": "minecraft:blackstone"
+            }
+          ],
+          "middle_material_count": 3,
+          "bottom_material": "minecraft:deepslate"
+        }
+      }
+    ],
+    "wildlife": {
+      "hostile": [
+        {
+          "identifier": "horror:skull_reaper",
+          "weight": 100,
+          "min_count": 2,
+          "max_count": 6
+        },
+        {
+          "identifier": "horror:cursed_crawler",
+          "weight": 80,
+          "min_count": 1,
+          "max_count": 3
+        },
+        {
+          "identifier": "horror:shadow_stalker",
+          "weight": 60,
+          "min_count": 1,
+          "max_count": 2
+        }
+      ],
+      "passive": [],
+      "ambient": [
+        {
+          "identifier": "minecraft:bat",
+          "weight": 100,
+          "min_count": 5,
+          "max_count": 10
+        }
+      ]
+    },
+    "minecraft:mob_events": {
+      "events": {
+        "horror:nightmare_event": {
+          "sequence": [
+            {
+              "randomize": [
+                {
+                  "weight": 1,
+                  "trigger": "event_run"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "Horror Dimension - A terrifying addon with custom biomes, monsters, and atmospheric effects",
+    "name": "Horror Dimension",
+    "uuid": "f8d4c5b0-1a2d-4e8f-9c3b-7f2e1d0a9b8c",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 0]
+  },
+  "modules": [
+    {
+      "description": "Horror Dimension Resource Pack",
+      "type": "resources",
+      "uuid": "a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d",
+      "version": [1, 0, 0]
+    },
+    {
+      "description": "Horror Dimension Behavior Pack",
+      "type": "data",
+      "uuid": "b2c3d4e5-f6a7-8b9c-0d1e-2f3a4b5c6d7e",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "b26e6404-b97f-37f7-8528-5e226e06b5b8",
+      "version": [0, 0, 1]
+    }
+  ]
+}
